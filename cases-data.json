@@ -190,6 +190,68 @@
           "sha256": "677a3302b4188ed0b5a8379a557a7e861cd644683603ed701e26c8946888c421"
         }
       ]
+    },
+    {
+      "title": "김포 사우동 싱크대 수전 누수, 새 수전으로 교체한 작업",
+      "summary": "김포 사우동에서 물이 새는 싱크대 수전을 새 수전으로 교체했습니다. 기존 수전을 분리하고 새 수전을 고정한 뒤, 물이 잘 나오고 새는 곳이 없는지 확인한 현장입니다.",
+      "id": "0b003aba570b725e3ab92015",
+      "region": "김포 사우동",
+      "url": "https://www.24sisudo.co.kr/cases/case-0b003aba570b725e3ab92015.html",
+      "image": "https://www.24sisudo.co.kr/uploads/0b003aba570b725e3ab92015/001.jpg",
+      "imageAlt": "새로 설치할 싱크대 수전과 고정 부품입니다.",
+      "imageWidth": 1200,
+      "imageHeight": 1600,
+      "photoHashes": [
+        "4a3f33555e5a65d9eb9b544e7b36ac7db56474b10cf405da5d0fed08b18c2658",
+        "6271c0efb533c0d60a21b29d8affd21b1a4cfeee44db93be72618b0d58e5d58b",
+        "66cbd88f284b6fb9c4b371e4c99e865b35f8231eb4475474f6bcfd11c22f1af7",
+        "9031cd5838f64ca695e090dced15482cd26e7a4a7993a5a41c243459691f8b78",
+        "ccc02570f2326aec2fb178d60a824e1de6c6687f380ef6cb1a8625d10bf5dc77",
+        "ce82966b0b844861081fe91afc1e7088d7209f3dbd93ce35ede44b2f88ee1294",
+        "e26ee08b69b2439140ea330236a7df6e197f077250334b6d81f51ed7d7e4cd37",
+        "f5da7900db0ee02edab257433ced2ea460af9b37a68aa5e26a2f1b17cf03f73e",
+        "f84f4249361ef7cafe13744ae4f6e63d4376c6048f2287dd053e34cbdb72f03d"
+      ],
+      "publishedAt": "2026-12-30T05:27:21+09:00",
+      "pageHash": "9b0bfc777da1bc3cb6df1a64c1643571b700db0d596f1be77ded9a6742e16183",
+      "assets": [
+        {
+          "url": "https://www.24sisudo.co.kr/uploads/0b003aba570b725e3ab92015/001.jpg",
+          "sha256": "49abd5861feaac55b96b485830389900d415b6e2d57b33e49336759020ece025"
+        },
+        {
+          "url": "https://www.24sisudo.co.kr/uploads/0b003aba570b725e3ab92015/002.jpg",
+          "sha256": "46dcd839101115b062a873ce7627fcfffada4536b3a3ef2b95cc0ccb64aeab14"
+        },
+        {
+          "url": "https://www.24sisudo.co.kr/uploads/0b003aba570b725e3ab92015/003.jpg",
+          "sha256": "c03f947dd91b8e0e7e1d613eb3b34667c55855dd4df66836754968ccab13163d"
+        },
+        {
+          "url": "https://www.24sisudo.co.kr/uploads/0b003aba570b725e3ab92015/004.jpg",
+          "sha256": "0aab71b1b4b618a889ab45c3756afec65697825cb5c0ca9902411388b990f5c1"
+        },
+        {
+          "url": "https://www.24sisudo.co.kr/uploads/0b003aba570b725e3ab92015/005.jpg",
+          "sha256": "f0f93d7360dda31465c6130f7c033b87f6b878edf497e3334849b9cab8692625"
+        },
+        {
+          "url": "https://www.24sisudo.co.kr/uploads/0b003aba570b725e3ab92015/006.jpg",
+          "sha256": "2d00d7ead733d3902283f4108e5f5659acd25a950aa5b29c77cb00c834a5dfbf"
+        },
+        {
+          "url": "https://www.24sisudo.co.kr/uploads/0b003aba570b725e3ab92015/007.jpg",
+          "sha256": "08a03629c547e4fb3d5114de37218f8a91636345b19897150671407503c59abf"
+        },
+        {
+          "url": "https://www.24sisudo.co.kr/uploads/0b003aba570b725e3ab92015/008.jpg",
+          "sha256": "b65d0acf86490e2d5b37aa5529b58856740b9dc5e670acfaa122eeaf9befccac"
+        },
+        {
+          "url": "https://www.24sisudo.co.kr/uploads/0b003aba570b725e3ab92015/009.jpg",
+          "sha256": "349c2e2f1ab6096973e758411de9ff8f6f233576bce1914592bcb73e06e1a633"
+        }
+      ]
     }
   ]
 }
